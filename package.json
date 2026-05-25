@@ -1,0 +1,21 @@
+{
+  "name": "repi",
+  "version": "0.1.0",
+  "description": "A Pi skill for lightweight session orchestration through direct Pi SDK snippets.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "skills"
+  ],
+  "keywords": [
+    "pi-package",
+    "pi",
+    "skill",
+    "orchestration"
+  ],
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
