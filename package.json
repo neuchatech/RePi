@@ -5,8 +5,12 @@
   "type": "module",
   "license": "MIT",
   "files": [
-    "skills"
+    "skills",
+    "scripts"
   ],
+  "bin": {
+    "repi-fork": "./scripts/repi-fork.mjs"
+  },
   "keywords": [
     "pi-package",
     "pi",
